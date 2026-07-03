@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "functions": {
+    "api/hostaway.js": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/api/hostaway", "destination": "/api/hostaway" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
